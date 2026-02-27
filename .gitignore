@@ -1,0 +1,55 @@
+# LeetPro Root Gitignore
+
+# Environment / Secret Files (MANDATORY)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.flaskenv
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Editor / IDE Directories
+.vscode/
+.idea/
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Frontend Dependencies & Build
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Backend Environment
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/.env
+backend/.venv
+backend/venv/
+backend/ENV/
+backend/env/
+
+# Backend Data / Uploads (MANDATORY EXCLUSION)
+backend/*.db
+backend/*.sqlite3
+backend/voice_notes/
+backend/data/
+
+# Logs
+logs
+*.log
